@@ -1,5 +1,5 @@
 # Slaying the Undead: How Long Does It Take to Kill Zombie Papers?
-Replication kit: Data and codes used in the paper "Slaying the Undead: How Long Does It Take to Kill Zombie Papers?" written by Marc Joëts and Valérie Mignon
+Replication kit: Data and codes used in the paper "Slaying the Undead: How Long Does It Take to Kill Zombie Papers?" written by Marc Joëts and Valérie Mignon, _Research Policy_, Volume 55, Issue 2, March 2026.
 
 This replication kit includes all the necessary data and R scripts to reproduce the results and figures presented in the manuscript and appendix. 
 
